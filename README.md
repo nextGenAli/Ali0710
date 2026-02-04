@@ -1,10 +1,9 @@
-# 👋 Hi, I'm Ali Ahmad  
+👋 Hi, I'm Ali Ahmad
 
-🎓 **B.E. in Electronics & Communication Engineering (2022-2026)**  
-📍 Thapar Institute of Engineering & Technology, Patiala, India  
-💻 Aspiring Full-Stack Developer | IoT & AI Enthusiast | Open Source Contributor  
+Full-Stack Developer (MERN) | IoT & Embedded C | AI Enthusiast  
+B.E. Electronics & Communication Engineering — Thapar Institute of Engineering & Technology
 
----
+I build scalable web applications, embedded systems, and algorithmic problem solvers with a focus on clean architecture and performance.
 
 ## 🚀 About Me  
 - 🌱 Currently learning **Web Development (React.js, MERN Stack)** & **DSA (Graphs, Trees, DP)**  
